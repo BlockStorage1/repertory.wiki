@@ -1,0 +1,1 @@
+Details of `repertory` local cache and eviction policy.
